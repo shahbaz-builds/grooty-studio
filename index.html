@@ -1,306 +1,423 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grooty Studio | Websites & 24/7 AI Systems for Businesses</title>
+  <title>Grooty Studio | Liquid-Fast Websites & 24/7 AI Systems</title>
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Boutique Studio Font Pairing -->
+  <!-- Sleek Modern Tech Studio Font Pairing -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Instrument Serif"', 'serif'],
+            sans: ['"Inter"', 'sans-serif'],
+            display: ['"Outfit"', 'sans-serif'],
           }
         }
       }
     }
   </script>
+
+  <style>
+    body {
+      background-color: #05070e;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    /* Animated Liquid Ambient Blobs */
+    @keyframes liquidFloat1 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(60px, 40px) scale(1.12); }
+    }
+    @keyframes liquidFloat2 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(-50px, -45px) scale(1.15); }
+    }
+    @keyframes liquidFloat3 {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(40px, -50px) scale(1.08); }
+    }
+    .orb-1 { animation: liquidFloat1 16s ease-in-out infinite; }
+    .orb-2 { animation: liquidFloat2 20s ease-in-out infinite; }
+    .orb-3 { animation: liquidFloat3 18s ease-in-out infinite; }
+
+    /* True Liquid Glass Material */
+    .liquid-glass {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0.03) 55%, rgba(255, 255, 255, 0.06) 100%);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow:
+        0 20px 45px -15px rgba(0, 0, 0, 0.6),
+        inset 0 1px 1px rgba(255, 255, 255, 0.38),
+        inset 0 -1px 1px rgba(255, 255, 255, 0.06);
+    }
+
+    .liquid-glass-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.09) 0%, rgba(255, 255, 255, 0.025) 100%);
+      backdrop-filter: blur(22px) saturate(165%);
+      -webkit-backdrop-filter: blur(22px) saturate(165%);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      box-shadow:
+        0 22px 44px -18px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.30);
+      transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .liquid-glass-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(255, 255, 255, 0.32);
+      box-shadow:
+        0 28px 55px -15px rgba(0, 0, 0, 0.75),
+        0 0 32px -10px rgba(56, 189, 248, 0.28),
+        inset 0 1px 1px rgba(255, 255, 255, 0.5);
+    }
+
+    .liquid-btn {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(226, 232, 240, 0.92) 100%);
+      color: #05070e;
+      box-shadow: 0 10px 30px -8px rgba(56, 189, 248, 0.45), inset 0 1px 1px #ffffff;
+      transition: all 0.25s ease;
+    }
+
+    .liquid-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 16px 35px -6px rgba(56, 189, 248, 0.65), inset 0 1px 2px #ffffff;
+    }
+
+    .glass-pill {
+      background: rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    }
+
+    /* Subtle noise overlay for ultra-premium glass depth */
+    .bg-grid-subtle {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
 </head>
-<body class="bg-[#F7F6F2] text-zinc-950 font-sans scroll-smooth">
+<body class="font-sans antialiased selection:bg-cyan-400/30 selection:text-white">
 
-  <!-- 1. MINIMAL STUDIO NAVBAR -->
-  <nav class="sticky top-0 z-40 bg-[#F7F6F2]/90 backdrop-blur border-b border-zinc-200 px-5 md:px-14 py-4 flex items-center justify-between">
-    <a href="#" class="flex items-center gap-2.5">
-      <span class="w-9 h-9 rounded-xl bg-zinc-950 text-white flex items-center justify-center font-extrabold text-sm tracking-tighter">GW</span>
-      <div>
-        <p class="font-extrabold text-sm sm:text-base leading-none tracking-tight">Grooty Studio</p>
-        <p class="text-[11px] text-zinc-500 mt-0.5">Websites • AI Bots • Automation</p>
+  <!-- FIXED LIQUID AURORA BACKGROUND -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none bg-grid-subtle">
+    <div class="orb-1 absolute -top-24 -left-20 w-[420px] h-[420px] sm:w-[560px] sm:h-[560px] rounded-full bg-cyan-500/25 blur-[120px]"></div>
+    <div class="orb-2 absolute top-[32%] -right-24 w-[380px] h-[380px] sm:w-[540px] sm:h-[540px] rounded-full bg-indigo-500/25 blur-[130px]"></div>
+    <div class="orb-3 absolute -bottom-28 left-[22%] w-[400px] h-[400px] sm:w-[520px] sm:h-[520px] rounded-full bg-emerald-400/20 blur-[130px]"></div>
+  </div>
+
+  <!-- 1. FLOATING LIQUID GLASS NAVBAR -->
+  <header class="sticky top-4 z-50 px-4 sm:px-6">
+    <nav class="liquid-glass max-w-5xl mx-auto rounded-full px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-br from-white via-cyan-100 to-indigo-200 text-slate-950 flex items-center justify-center font-display font-extrabold text-sm tracking-tight shadow-md">
+          GW
+        </span>
+        <div>
+          <p class="font-display font-bold text-sm sm:text-base leading-none tracking-tight text-white">Grooty Studio</p>
+          <p class="text-[10px] text-slate-300/80 mt-0.5 tracking-wide">Websites • AI Automation</p>
+        </div>
+      </a>
+
+      <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#work" class="hover:text-white transition">Live Demos</a>
+        <a href="#process" class="hover:text-white transition">Process</a>
+        <a href="#pricing" class="hover:text-white transition">Pricing</a>
       </div>
-    </a>
 
-    <div class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-600">
-      <a href="#work" class="hover:text-zinc-950 transition">Live Work</a>
-      <a href="#process" class="hover:text-zinc-950 transition">How It Works</a>
-      <a href="#pricing" class="hover:text-zinc-950 transition">Pricing</a>
-    </div>
-
-    <a href="#contact" class="whitespace-nowrap bg-zinc-950 text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-full hover:bg-emerald-700 transition">
-      Free Demo →
-    </a>
-  </nav>
+      <a href="#contact" class="liquid-btn whitespace-nowrap text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2 rounded-full">
+        Free Demo →
+      </a>
+    </nav>
+  </header>
 
   <!-- 2. HERO SECTION -->
-  <section class="px-5 md:px-14 pt-16 pb-14 md:pt-24 md:pb-20 max-w-6xl mx-auto">
-    <div class="max-w-4xl">
-      <span class="inline-flex items-center gap-2 text-xs font-semibold bg-white border border-zinc-200 text-zinc-700 px-3.5 py-1.5 rounded-full shadow-sm">
-        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Accepting New Projects • India & Worldwide
-      </span>
-
-      <h1 class="font-serif text-5xl sm:text-6xl md:text-7xl text-zinc-950 mt-6 leading-[1.06] tracking-tight">
-        Websites that bring <span class="italic text-emerald-700">real customers,</span> not just clicks.
-      </h1>
-
-      <p class="text-zinc-600 mt-6 text-base sm:text-lg max-w-2xl leading-relaxed">
-        We build high-speed websites for Clinics, Gyms, Coaching Centres, and Local Brands — complete with a <strong class="text-zinc-950 font-semibold">24/7 AI Receptionist</strong> and <strong class="text-zinc-950 font-semibold">Automatic WhatsApp + Google Sheet Lead Tracking</strong> built right in.
-      </p>
-
-      <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
-        <a href="#work" class="text-center bg-zinc-950 text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-emerald-700 transition shadow-md">
-          Explore Live AI Demos ↓
-        </a>
-        <a href="#contact" class="text-center bg-white border border-zinc-300 text-zinc-900 font-semibold px-7 py-3.5 rounded-xl hover:border-zinc-950 transition">
-          Get a Free Sample For Your Business
-        </a>
-      </div>
+  <section class="px-5 md:px-10 pt-16 pb-14 md:pt-24 md:pb-20 max-w-6xl mx-auto text-center">
+    <div class="inline-flex items-center gap-2 glass-pill px-4 py-1.5 rounded-full text-xs font-medium text-cyan-200">
+      <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_10px_#34d399]"></span>
+      Accepting New Brands • 48-Hour First Preview
     </div>
 
-    <!-- Trust Metrics Strip -->
-    <div class="mt-14 pt-8 border-t border-zinc-200 grid grid-cols-2 md:grid-cols-4 gap-6">
-      <div>
-        <p class="text-2xl sm:text-3xl font-extrabold text-zinc-950">48 Hrs</p>
-        <p class="text-xs text-zinc-500 mt-1">First Live Preview Delivery</p>
-      </div>
-      <div>
-        <p class="text-2xl sm:text-3xl font-extrabold text-zinc-950">24/7 AI</p>
-        <p class="text-xs text-zinc-500 mt-1">Instant Smart Customer Replies</p>
-      </div>
-      <div>
-        <p class="text-2xl sm:text-3xl font-extrabold text-zinc-950">₹0/mo</p>
-        <p class="text-xs text-zinc-500 mt-1">Fast Cloud Hosting Included</p>
-      </div>
-      <div>
-        <p class="text-2xl sm:text-3xl font-extrabold text-zinc-950">100%</p>
-        <p class="text-xs text-zinc-500 mt-1">Mobile-First & WhatsApp Ready</p>
-      </div>
+    <h1 class="font-display font-bold text-4xl sm:text-6xl md:text-7xl text-white mt-7 leading-[1.06] tracking-tight max-w-4xl mx-auto">
+      Websites that book <span class="bg-gradient-to-r from-cyan-300 via-white to-indigo-300 bg-clip-text text-transparent">real clients</span> while you sleep.
+    </h1>
+
+    <p class="text-slate-300 mt-6 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+      We craft ultra-fast, luxury websites for <strong class="text-white font-semibold">Salons, Clinics, Boutiques & Gyms</strong> — powered by a <strong class="text-white font-semibold">24/7 AI Receptionist</strong> and <strong class="text-white font-semibold">Auto WhatsApp + Google Sheet</strong> lead tracking.
+    </p>
+
+    <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+      <a href="#work" class="liquid-btn w-full sm:w-auto font-display font-semibold px-8 py-3.5 rounded-full text-sm sm:text-base">
+        Test Live AI Demos ↓
+      </a>
+      <a href="#contact" class="glass-pill w-full sm:w-auto text-white font-display font-medium px-8 py-3.5 rounded-full hover:bg-white/15 transition text-sm sm:text-base">
+        Get a Free Sample For Your Brand
+      </a>
     </div>
-  </section>
 
-  <!-- 3. LIVE WORK SHOWCASE (BENTO CARDS) -->
-  <section id="work" class="px-5 md:px-14 py-16 bg-white border-y border-zinc-200">
-    <div class="max-w-6xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-        <div>
-          <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Selected Live Projects</p>
-          <h2 class="font-serif text-4xl md:text-5xl text-zinc-950 mt-2">Click & Test Real Working Systems</h2>
-        </div>
-        <p class="text-sm text-zinc-500 max-w-md">Not just static mockups — open the live links below to test the AI assistant and appointment booking flow yourself.</p>
+    <!-- Floating Glass Niche Strip -->
+    <div class="mt-10 flex flex-wrap items-center justify-center gap-2 text-xs text-slate-300">
+      <span class="glass-pill px-3.5 py-1.5 rounded-full">Bridal Salons & MUAs</span>
+      <span class="glass-pill px-3.5 py-1.5 rounded-full">Dental & Skin Clinics</span>
+      <span class="glass-pill px-3.5 py-1.5 rounded-full">Boutiques & Fashion</span>
+      <span class="glass-pill px-3.5 py-1.5 rounded-full">Gyms & Coaching</span>
+    </div>
+
+    <!-- Liquid Glass Metrics Dock -->
+    <div class="liquid-glass mt-14 rounded-3xl p-6 sm:p-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
+      <div>
+        <p class="font-display text-2xl sm:text-3xl font-bold text-white">48 Hrs</p>
+        <p class="text-xs text-slate-300/80 mt-1">Custom Live Preview</p>
       </div>
-
-      <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Project 1: Dental Clinic AI System -->
-        <div class="group rounded-3xl border border-zinc-200 bg-[#F7F6F2] overflow-hidden flex flex-col justify-between hover:border-zinc-950 transition">
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] font-bold uppercase tracking-wider bg-teal-900 text-white px-3 py-1 rounded-full">Healthcare • AI</span>
-              <span class="text-xs font-semibold text-emerald-700">● Live</span>
-            </div>
-
-            <h3 class="font-serif text-3xl text-zinc-950 mt-5">Smile Dental & Implant Studio</h3>
-            <p class="text-sm text-zinc-600 mt-3 leading-relaxed">
-              Editorial light-mode clinic website with interactive treatment fee tabs, date/time slot picker, Google Sheet CRM, and a live Gemini AI Receptionist.
-            </p>
-
-            <div class="mt-5 flex flex-wrap gap-1.5 text-xs font-medium text-zinc-700">
-              <span class="bg-white border border-zinc-200 px-2.5 py-1 rounded-lg">Gemini AI Bot</span>
-              <span class="bg-white border border-zinc-200 px-2.5 py-1 rounded-lg">Google Sheet CRM</span>
-              <span class="bg-white border border-zinc-200 px-2.5 py-1 rounded-lg">Slot Picker</span>
-            </div>
-          </div>
-
-          <div class="px-6 sm:px-7 py-4 bg-white border-t border-zinc-200 flex items-center justify-between gap-2">
-            <p class="text-xs text-zinc-500">Clinics & Doctors</p>
-            <a href="https://clinic-demo-1-57pw.vercel.app" target="_blank"
-              class="whitespace-nowrap bg-zinc-950 text-white text-xs font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-700 transition">
-              Open Live Site ↗
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 2: Salon & Bridal Studio AI System -->
-        <div class="group rounded-3xl border border-rose-200 bg-[#FDFBF7] overflow-hidden flex flex-col justify-between hover:border-[#4A1525] transition">
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] font-bold uppercase tracking-wider bg-[#4A1525] text-white px-3 py-1 rounded-full">Beauty & Bridal • AI</span>
-              <span class="text-xs font-semibold text-emerald-700">● Live</span>
-            </div>
-
-            <h3 class="font-serif text-3xl text-zinc-950 mt-5">Velvet Glow Bridal Studio</h3>
-            <p class="text-sm text-zinc-600 mt-3 leading-relaxed">
-              Luxury rose & ivory salon site with interactive Bridal/Hair/Skin rate cards, slot booking, WhatsApp confirmation, and a 24/7 AI Beauty Concierge.
-            </p>
-
-            <div class="mt-5 flex flex-wrap gap-1.5 text-xs font-medium text-zinc-700">
-              <span class="bg-white border border-rose-100 px-2.5 py-1 rounded-lg">AI Beauty Desk</span>
-              <span class="bg-white border border-rose-100 px-2.5 py-1 rounded-lg">Bridal Rate Tabs</span>
-              <span class="bg-white border border-rose-100 px-2.5 py-1 rounded-lg">Slot Booking</span>
-            </div>
-          </div>
-
-          <div class="px-6 sm:px-7 py-4 bg-white border-t border-rose-100 flex items-center justify-between gap-2">
-            <p class="text-xs text-zinc-500">Salons & MUAs</p>
-            <a href="https://salon-demo-1-six.vercel.app" target="_blank"
-              class="whitespace-nowrap bg-[#4A1525] text-white text-xs font-bold px-4 py-2.5 rounded-xl hover:bg-[#6B2138] transition">
-              Open Live Site ↗
-            </a>
-          </div>
-        </div>
-
-        <!-- Project 3: Gym & Fitness System -->
-        <div class="group rounded-3xl border border-zinc-200 bg-zinc-950 text-white overflow-hidden flex flex-col justify-between hover:border-emerald-400 transition">
-          <div class="p-6 sm:p-7">
-            <div class="flex items-center justify-between gap-2">
-              <span class="text-[11px] font-bold uppercase tracking-wider bg-emerald-400 text-black px-3 py-1 rounded-full">Fitness • Lead Gen</span>
-              <span class="text-xs font-semibold text-emerald-400">● Live</span>
-            </div>
-
-            <h3 class="font-serif text-3xl text-white mt-5">N Square Fitness Studio</h3>
-            <p class="text-sm text-zinc-400 mt-3 leading-relaxed">
-              High-energy dark-mode gym website with an interactive BMI Score Calculator, membership plan showcase, 3-day free trial WhatsApp funnel, and AI coach widget.
-            </p>
-
-            <div class="mt-5 flex flex-wrap gap-1.5 text-xs font-medium text-zinc-300">
-              <span class="bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded-lg">BMI Calculator</span>
-              <span class="bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded-lg">WhatsApp Pass</span>
-              <span class="bg-zinc-900 border border-zinc-800 px-2.5 py-1 rounded-lg">AI Coach Widget</span>
-            </div>
-          </div>
-
-          <div class="px-6 sm:px-7 py-4 bg-zinc-900 border-t border-zinc-800 flex items-center justify-between gap-2">
-            <p class="text-xs text-zinc-400">Gyms & Coaching</p>
-            <a href="https://gym-demo-1-nine.vercel.app" target="_blank"
-              class="whitespace-nowrap bg-emerald-400 text-black text-xs font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-300 transition">
-              Open Live Site ↗
-            </a>
-          </div>
-        </div>
+      <div>
+        <p class="font-display text-2xl sm:text-3xl font-bold text-cyan-300">24/7 AI</p>
+        <p class="text-xs text-slate-300/80 mt-1">Instant Rate & Slot Replies</p>
+      </div>
+      <div>
+        <p class="font-display text-2xl sm:text-3xl font-bold text-emerald-300">₹0 / mo</p>
+        <p class="text-xs text-slate-300/80 mt-1">Fast Cloud Hosting Included</p>
+      </div>
+      <div>
+        <p class="font-display text-2xl sm:text-3xl font-bold text-indigo-300">100%</p>
+        <p class="text-xs text-slate-300/80 mt-1">Mobile & WhatsApp Ready</p>
       </div>
     </div>
   </section>
 
-  <!-- 4. WHY WORK WITH US / 3-STEP PROCESS -->
-  <section id="process" class="px-5 md:px-14 py-16 max-w-6xl mx-auto">
+  <!-- 3. LIVE WORK SHOWCASE (LIQUID GLASS BENTO CARDS) -->
+  <section id="work" class="px-5 md:px-10 py-16 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">Interactive Portfolio</p>
+        <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">Click & Test Real Working Systems</h2>
+      </div>
+      <p class="text-sm text-slate-300 max-w-md">Not static screenshots — tap any project below to chat with the live AI assistant and test the booking flow yourself.</p>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Project 1: Salon & Bridal AI System -->
+      <div class="liquid-glass-card rounded-3xl overflow-hidden flex flex-col justify-between">
+        <div class="p-6 sm:p-7">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold uppercase tracking-wider bg-rose-500/20 text-rose-200 border border-rose-300/25 px-3 py-1 rounded-full">Beauty & Bridal • AI</span>
+            <span class="text-xs font-medium text-emerald-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live
+            </span>
+          </div>
+
+          <h3 class="font-display font-bold text-2xl text-white mt-5">Velvet Glow Bridal Studio</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Luxury rose & ivory salon experience with interactive Bridal/Hair/Skin rate cards, slot booking, WhatsApp alerts, and a 24/7 AI Beauty Desk.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-200">
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">AI Beauty Desk</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">Rate Card Tabs</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">Slot Picker</span>
+          </div>
+        </div>
+
+        <div class="px-6 sm:px-7 py-4 bg-white/[0.04] border-t border-white/10 flex items-center justify-between gap-2">
+          <p class="text-xs text-slate-400">Salons, MUAs & Boutiques</p>
+          <a href="https://salon-demo-1-six.vercel.app" target="_blank"
+            class="whitespace-nowrap bg-white text-slate-950 text-xs font-bold px-4 py-2 rounded-full hover:bg-rose-200 transition">
+            Open Live ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2: Dental Clinic AI System -->
+      <div class="liquid-glass-card rounded-3xl overflow-hidden flex flex-col justify-between">
+        <div class="p-6 sm:p-7">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold uppercase tracking-wider bg-cyan-500/20 text-cyan-200 border border-cyan-300/25 px-3 py-1 rounded-full">Healthcare • Full-Stack AI</span>
+            <span class="text-xs font-medium text-emerald-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live
+            </span>
+          </div>
+
+          <h3 class="font-display font-bold text-2xl text-white mt-5">Smile Dental & Implant Studio</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            Clean medical website with interactive treatment fees, appointment slot picker, automatic Google Sheet CRM, and live Gemini AI Receptionist.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-200">
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">Gemini AI Bot</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">Google Sheet CRM</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">Mobile Call Bar</span>
+          </div>
+        </div>
+
+        <div class="px-6 sm:px-7 py-4 bg-white/[0.04] border-t border-white/10 flex items-center justify-between gap-2">
+          <p class="text-xs text-slate-400">Dental & Skin Clinics</p>
+          <a href="https://clinic-demo-1-57pw.vercel.app" target="_blank"
+            class="whitespace-nowrap bg-white text-slate-950 text-xs font-bold px-4 py-2 rounded-full hover:bg-cyan-200 transition">
+            Open Live ↗
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3: Gym & Fitness System -->
+      <div class="liquid-glass-card rounded-3xl overflow-hidden flex flex-col justify-between">
+        <div class="p-6 sm:p-7">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-semibold uppercase tracking-wider bg-emerald-500/20 text-emerald-200 border border-emerald-300/25 px-3 py-1 rounded-full">Fitness • Lead Gen</span>
+            <span class="text-xs font-medium text-emerald-300 flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> Live
+            </span>
+          </div>
+
+          <h3 class="font-display font-bold text-2xl text-white mt-5">N Square Fitness Studio</h3>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+            High-conversion dark fitness website featuring an interactive BMI Score Calculator, membership tiers, 3-day free trial WhatsApp funnel, and coach widget.
+          </p>
+
+          <div class="mt-5 flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-200">
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">BMI Calculator</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">WhatsApp Pass</span>
+            <span class="bg-white/10 border border-white/10 px-2.5 py-1 rounded-lg">AI Coach Chat</span>
+          </div>
+        </div>
+
+        <div class="px-6 sm:px-7 py-4 bg-white/[0.04] border-t border-white/10 flex items-center justify-between gap-2">
+          <p class="text-xs text-slate-400">Gyms & Coaching</p>
+          <a href="https://gym-demo-1-nine.vercel.app" target="_blank"
+            class="whitespace-nowrap bg-white text-slate-950 text-xs font-bold px-4 py-2 rounded-full hover:bg-emerald-200 transition">
+            Open Live ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. ZERO-RISK 3-STEP PROCESS -->
+  <section id="process" class="px-5 md:px-10 py-16 max-w-6xl mx-auto">
     <div class="text-center max-w-2xl mx-auto">
-      <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Zero-Risk Process</p>
-      <h2 class="font-serif text-4xl md:text-5xl text-zinc-950 mt-2">See Your Demo First, Decide Later</h2>
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">Zero-Risk Workflow</p>
+      <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">See Your Demo First, Pay Later</h2>
     </div>
 
     <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
-      <div class="bg-white border border-zinc-200 rounded-3xl p-7">
-        <span class="font-serif text-4xl text-emerald-700">01</span>
-        <h3 class="text-lg font-bold mt-3">Free Custom Preview</h3>
-        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">We build a live preview tailored to your business name, services, and location first — with zero upfront commitment.</p>
+      <div class="liquid-glass-card rounded-3xl p-7">
+        <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl glass-pill font-display font-bold text-cyan-300 text-lg">01</span>
+        <h3 class="font-display font-bold text-xl text-white mt-5">Free Custom Preview</h3>
+        <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">We design a live sample tailored to your brand name, photos, and services first — zero advance payment needed.</p>
       </div>
-      <div class="bg-white border border-zinc-200 rounded-3xl p-7">
-        <span class="font-serif text-4xl text-emerald-700">02</span>
-        <h3 class="text-lg font-bold mt-3">AI & Lead Automation</h3>
-        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">We integrate your real photos, pricing, WhatsApp number, Google Sheet lead tracker, and a custom-trained 24/7 AI assistant.</p>
+      <div class="liquid-glass-card rounded-3xl p-7">
+        <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl glass-pill font-display font-bold text-indigo-300 text-lg">02</span>
+        <h3 class="font-display font-bold text-xl text-white mt-5">AI & Lead Integration</h3>
+        <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">We train your 24/7 AI Assistant on your exact rates & timings and connect instant WhatsApp + Google Sheet lead tracking.</p>
       </div>
-      <div class="bg-white border border-zinc-200 rounded-3xl p-7">
-        <span class="font-serif text-4xl text-emerald-700">03</span>
-        <h3 class="text-lg font-bold mt-3">Launch & Google Maps Sync</h3>
-        <p class="text-sm text-zinc-600 mt-2 leading-relaxed">Your website goes live in 48–72 hours connected to your custom domain and Google Business Profile, along with full code ownership.</p>
+      <div class="liquid-glass-card rounded-3xl p-7">
+        <span class="inline-flex items-center justify-center w-11 h-11 rounded-2xl glass-pill font-display font-bold text-emerald-300 text-lg">03</span>
+        <h3 class="font-display font-bold text-xl text-white mt-5">Launch in 48–72 Hours</h3>
+        <p class="text-sm text-slate-300 mt-2.5 leading-relaxed">Your website goes live ready for your Instagram Bio and Google Maps profile, with full ownership and custom domain support.</p>
       </div>
     </div>
   </section>
 
-  <!-- 5. TRANSPARENT PACKAGES -->
-  <section id="pricing" class="px-5 md:px-14 py-16 bg-zinc-950 text-white">
-    <div class="max-w-5xl mx-auto">
-      <div class="text-center max-w-xl mx-auto">
-        <p class="text-xs font-bold uppercase tracking-widest text-emerald-400">Transparent Pricing</p>
-        <h2 class="font-serif text-4xl md:text-5xl mt-2">Simple One-Time Packages</h2>
-        <p class="text-sm text-zinc-400 mt-2">No hidden monthly agency retainers. Your custom domain (.in / .com) stays 100% registered in your name.</p>
+  <!-- 5. TRANSPARENT PACKAGES (₹2,999 – ₹4,999) -->
+  <section id="pricing" class="px-5 md:px-10 py-16 max-w-5xl mx-auto">
+    <div class="text-center max-w-xl mx-auto">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">Transparent Pricing</p>
+      <h2 class="font-display font-bold text-3xl sm:text-5xl text-white mt-2">Simple One-Time Packages</h2>
+      <p class="text-sm text-slate-300 mt-3">No hidden monthly agency fees. Custom domain (.in / .com) optional at actuals, 100% registered in your name.</p>
+    </div>
+
+    <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
+      <!-- Plan 1: ₹2,999 -->
+      <div class="liquid-glass-card rounded-3xl p-8 flex flex-col justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-slate-300">Starter Brand Website</p>
+          <div class="mt-4 flex items-baseline gap-2">
+            <h3 class="font-display text-5xl font-extrabold text-white">₹2,999</h3>
+            <span class="text-xs text-slate-400">one-time</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-3 leading-relaxed">Best for Salons, Boutiques, Clinics & Local Brands wanting a luxury website and direct WhatsApp bookings.</p>
+
+          <ul class="mt-7 space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-2.5"><span class="text-cyan-300">✓</span> Custom Mobile-First Luxury Design</li>
+            <li class="flex items-start gap-2.5"><span class="text-cyan-300">✓</span> Interactive Services / Rate Card & Photo Gallery</li>
+            <li class="flex items-start gap-2.5"><span class="text-cyan-300">✓</span> Instant WhatsApp Appointment & Order Form</li>
+            <li class="flex items-start gap-2.5"><span class="text-cyan-300">✓</span> Instagram Bio & Google Maps Ready + Free Hosting</li>
+            <li class="flex items-start gap-2.5"><span class="text-cyan-300">✓</span> Complete Source Code Ownership</li>
+          </ul>
+        </div>
+
+        <a href="#contact" onclick="selectPackage('Starter Brand Website (₹2,999)')"
+          class="mt-8 block text-center glass-pill text-white font-display font-semibold py-3.5 rounded-full hover:bg-white hover:text-slate-950 transition text-sm">
+          Book Starter Package →
+        </a>
       </div>
 
-      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-7">
-        <!-- Plan 1 -->
-        <div class="p-8 rounded-3xl bg-zinc-900 border border-zinc-800 flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-zinc-400">Starter Business Site</p>
-            <h3 class="text-4xl font-extrabold mt-3">₹4,999 <span class="text-sm font-normal text-zinc-400">one-time</span></h3>
-            <p class="text-sm text-zinc-400 mt-2">Ideal for local businesses looking for a fast, premium website and direct WhatsApp inquiries.</p>
-            <ul class="mt-6 space-y-3 text-sm text-zinc-300">
-              <li>✓ Custom Mobile-Friendly Design (Zero Template Look)</li>
-              <li>✓ Interactive Services, Pricing & Reviews Section</li>
-              <li>✓ Direct WhatsApp Lead & Appointment Form</li>
-              <li>✓ Google Maps Profile Integration + Free Cloud Hosting</li>
-              <li>✓ Full Source Code Handover</li>
-            </ul>
+      <!-- Plan 2: ₹4,999 -->
+      <div class="liquid-glass rounded-3xl p-8 flex flex-col justify-between relative border-cyan-300/40 shadow-[0_0_50px_-15px_rgba(34,211,238,0.35)]">
+        <span class="absolute -top-3.5 right-7 bg-gradient-to-r from-cyan-300 to-emerald-300 text-slate-950 text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-lg">
+          Most Popular
+        </span>
+
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-widest text-cyan-300">AI Growth System</p>
+          <div class="mt-4 flex items-baseline gap-2">
+            <h3 class="font-display text-5xl font-extrabold text-white">₹4,999</h3>
+            <span class="text-xs text-slate-300">one-time</span>
           </div>
-          <a href="#contact" onclick="selectPackage('Starter Business Site (₹4,999)')"
-            class="mt-8 block text-center bg-white text-zinc-950 font-bold py-3.5 rounded-xl hover:bg-zinc-200 transition text-sm">
-            Book Starter Package →
-          </a>
+          <p class="text-sm text-slate-200 mt-3 leading-relaxed">Complete automated client system — answers customer inquiries 24/7 and logs every lead automatically.</p>
+
+          <ul class="mt-7 space-y-3 text-sm text-white">
+            <li class="flex items-start gap-2.5"><span class="text-emerald-300">✓</span> Everything in Starter Brand Website</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-300">✓</span> <strong>24/7 Custom AI Receptionist</strong> (English & Hinglish)</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-300">✓</span> <strong>Automatic Google Sheet Lead CRM</strong> (Live on Phone)</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-300">✓</span> Interactive Slot Picker / Custom Calculator</li>
+            <li class="flex items-start gap-2.5"><span class="text-emerald-300">✓</span> 30 Days Free Updates & Tech Support</li>
+          </ul>
         </div>
 
-        <!-- Plan 2 -->
-        <div class="p-8 rounded-3xl bg-zinc-900 border-2 border-emerald-400 flex flex-col justify-between relative">
-          <span class="absolute -top-3 right-6 bg-emerald-400 text-black text-[11px] font-extrabold uppercase px-3 py-1 rounded-full">Most Popular</span>
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-emerald-400">Growth Website + AI System</p>
-            <h3 class="text-4xl font-extrabold mt-3">₹7,999 <span class="text-sm font-normal text-zinc-400">one-time</span></h3>
-            <p class="text-sm text-zinc-300 mt-2">A complete 24/7 automated customer acquisition system built for Clinics, Gyms, and Coaching Centres.</p>
-            <ul class="mt-6 space-y-3 text-sm text-zinc-200">
-              <li>✓ Everything in Starter Business Site</li>
-              <li>✓ <strong>24/7 Custom Gemini AI Receptionist</strong> (English & Regional)</li>
-              <li>✓ <strong>Automatic Google Sheet Lead CRM</strong> (Zero Missed Leads)</li>
-              <li>✓ Custom Interactive Tool (BMI Calculator / Slot Picker)</li>
-              <li>✓ 30 Days Free Support & Updates</li>
-            </ul>
-          </div>
-          <a href="#contact" onclick="selectPackage('Growth Website + AI System (₹7,999)')"
-            class="mt-8 block text-center bg-emerald-400 text-black font-bold py-3.5 rounded-xl hover:bg-emerald-300 transition text-sm">
-            Book AI Growth System →
-          </a>
-        </div>
+        <a href="#contact" onclick="selectPackage('AI Growth System (₹4,999)')"
+          class="liquid-btn mt-8 block text-center font-display font-bold py-3.5 rounded-full text-sm">
+          Book AI Growth System →
+        </a>
       </div>
     </div>
   </section>
 
   <!-- 6. WHATSAPP CONTACT / FREE DEMO REQUEST -->
-  <section id="contact" class="px-5 md:px-14 py-16 max-w-3xl mx-auto">
-    <div class="bg-white border border-zinc-200 rounded-3xl p-7 sm:p-10 shadow-sm">
+  <section id="contact" class="px-5 md:px-10 py-16 max-w-3xl mx-auto">
+    <div class="liquid-glass rounded-[2rem] p-7 sm:p-11">
       <div class="text-center">
-        <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Start Your Project</span>
-        <h2 class="font-serif text-3xl sm:text-4xl text-zinc-950 mt-2">Get a Free Demo For Your Business</h2>
-        <p class="text-sm text-zinc-500 mt-2">Share your business name and we'll send you a custom live preview link within 24–48 hours.</p>
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300">Start Your Project</span>
+        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mt-2">Get a Free Sample For Your Business</h2>
+        <p class="text-sm text-slate-300 mt-2.5">Share your business name and we'll send you a custom live preview link within 24–48 hours.</p>
       </div>
 
       <form id="studioForm" class="mt-8 space-y-4">
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <input id="clientName" type="text" required placeholder="Your Name"
-            class="w-full px-4 py-3.5 rounded-xl bg-zinc-50 border border-zinc-300 text-sm focus:border-zinc-950 focus:bg-white outline-none" />
-          <input id="businessName" type="text" required placeholder="Business / Clinic / Gym Name"
-            class="w-full px-4 py-3.5 rounded-xl bg-zinc-50 border border-zinc-300 text-sm focus:border-zinc-950 focus:bg-white outline-none" />
+            class="w-full px-4 py-3.5 rounded-2xl bg-white/[0.07] border border-white/15 text-sm text-white placeholder:text-slate-400 focus:border-cyan-300 focus:bg-white/[0.11] outline-none transition" />
+          <input id="businessName" type="text" required placeholder="Salon / Clinic / Brand Name"
+            class="w-full px-4 py-3.5 rounded-2xl bg-white/[0.07] border border-white/15 text-sm text-white placeholder:text-slate-400 focus:border-cyan-300 focus:bg-white/[0.11] outline-none transition" />
         </div>
 
         <select id="packageSelect"
-          class="w-full px-4 py-3.5 rounded-xl bg-zinc-50 border border-zinc-300 text-sm focus:border-zinc-950 focus:bg-white outline-none">
-          <option value="Growth Website + AI System (₹7,999)">Interested in: Growth Website + AI System (₹7,999)</option>
-          <option value="Starter Business Site (₹4,999)">Interested in: Starter Business Site (₹4,999)</option>
+          class="w-full px-4 py-3.5 rounded-2xl bg-slate-900/90 border border-white/15 text-sm text-white focus:border-cyan-300 outline-none transition">
+          <option value="AI Growth System (₹4,999)">Interested in: AI Growth System (₹4,999)</option>
+          <option value="Starter Brand Website (₹2,999)">Interested in: Starter Brand Website (₹2,999)</option>
           <option value="Free Custom Demo First">Interested in: Free Custom Demo First</option>
         </select>
 
         <button type="submit"
-          class="w-full bg-zinc-950 text-white font-bold py-4 rounded-xl hover:bg-emerald-700 transition text-sm sm:text-base">
+          class="liquid-btn w-full font-display font-bold py-4 rounded-full text-sm sm:text-base mt-2">
           Message Grooty Studio on WhatsApp →
         </button>
       </form>
@@ -308,14 +425,14 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="text-center py-8 px-5 border-t border-zinc-200 text-xs text-zinc-500">
-    <p class="font-bold text-zinc-900">Grooty Studio</p>
-    <p class="mt-1">Custom Websites & AI Automation for Modern Businesses</p>
-    <p class="mt-2">© 2026 Grooty Studio. All rights reserved.</p>
+  <footer class="text-center py-10 px-5 border-t border-white/10 text-xs text-slate-400">
+    <p class="font-display font-bold text-sm text-white">Grooty Studio</p>
+    <p class="mt-1">Custom Websites & 24/7 AI Automation for Modern Brands</p>
+    <p class="mt-2 text-slate-500">© 2026 Grooty Studio. All rights reserved.</p>
   </footer>
 
   <script>
-    const myPhone = "918804334786";
+    const myPhone = "917781897778";
 
     function selectPackage(pkg) {
       document.getElementById("packageSelect").value = pkg;
@@ -327,7 +444,7 @@
       const biz = document.getElementById("businessName").value.trim();
       const pkg = document.getElementById("packageSelect").value;
 
-      const msg = `Hi Grooty Studio! My name is ${name} (Business: ${biz}). I'm interested in "${pkg}" and would like to discuss my website.`;
+      const msg = `Hi Grooty Studio! My name is ${name} (Business: ${biz}). I'm interested in "${pkg}" and would like to see a demo for my brand.`;
       window.open(`https://wa.me/${myPhone}?text=${encodeURIComponent(msg)}`, "_blank");
     });
   </script>
